@@ -1,5 +1,9 @@
 # World News — 4 December 2026
 
+[![make.fun](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/Jzzz66/makefun-news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/Jzzz66/makefun-news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204)
+
 One-image summary of world news for Friday, 4 December 2026, prepared for the
 make.fun bounty "Sum up 4 December's world news in one image"
 (https://make.fun/bounty/news-image-20261204). The layout and artwork are
